@@ -1,0 +1,4 @@
+- Article content from the WARFRAME Fandom site is located in the ```warframe``` folder.
+- Scripts specific to the WARFRAME wiki are located in the ```userscripts``` subfolder under ```scripts```.
+- Note that the WARFRAME wiki family is defined in ```warframe_family.py``` under the ```families``` subfolder in ```pywikibot```.
+- If you want to link the bot to a GitHub repository, make a new file in the main directory called ```github-pat.txt``` containing the personal access token of your GitHub account.
